@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Login from "../pages/Login";
-import Register from "../pages/Register";   
-import Index from "../pages/Index";
-import Calificaciones from "../pages/Calificaciones";
+import Login from "../pages/login";
+import Register from "../pages/Register"; 
+import Index from "../pages/index";
+import Calificaciones from "../pages/calificaciones";
 import ProtectedRoute from "./ProtectedRoute";
 
 /* ESTE ARCHIVO CONTROLA QUÉ PÁGINA SE MUESTRA SEGÚN LA RUTA :) */
