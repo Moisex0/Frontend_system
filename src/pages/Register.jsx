@@ -14,7 +14,7 @@ export default function Register() {
   const navigate = useNavigate();
 
   /* DIRECCIÓN DEL BACKEND PARA HACER LA PETICIÓN :) */
-  const API = "http://localhost:3000";
+  const API = "https://backend-system-s811.onrender.com";
 
   /* ESTA FUNCIÓN ENVÍA LOS DATOS PARA CREAR UN NUEVO USUARIO :) */
   const registrar = async () => {

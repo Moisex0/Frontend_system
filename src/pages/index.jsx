@@ -30,7 +30,7 @@ export default function Index() {
   const [mostrarModal, setMostrarModal] = useState(false);
   const [alumnoEliminar, setAlumnoEliminar] = useState(null);
 
-  const API = "http://localhost:3000";
+  const API = "https://backend-system-s811.onrender.com";
 
   /* OBTENER ALUMNOS DEL USUARIO */
   const obtenerAlumnos = async () => {

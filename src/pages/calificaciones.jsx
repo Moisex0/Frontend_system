@@ -29,7 +29,7 @@ export default function Calificaciones() {
   const [mostrarConfirmacion, setMostrarConfirmacion] = useState(false);
   const [calificacionEliminar, setCalificacionEliminar] = useState(null);
 
-  const API = "http://localhost:3000";
+  const API = "https://backend-system-s811.onrender.com";
 
   useEffect(() => {
     obtenerCalificaciones();

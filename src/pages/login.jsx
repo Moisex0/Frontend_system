@@ -14,7 +14,7 @@ export default function Login() {
   const navigate = useNavigate();
 
   /* DIRECCION DEL BACKEND PARA HACER LAS PETICIONES :) */
-  const API = "http://localhost:3000";
+  const API = "https://backend-system-s811.onrender.com";
 
   /* ESTA FUNCION REVISA LOS DATOS Y MANDA LA PETICION AL BACKEND :) */
   const iniciarSesion = async () => {
